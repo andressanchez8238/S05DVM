@@ -7,9 +7,12 @@ public class GameManager : MonoBehaviour
 {
     public CinemachineCamera camA;
     public CinemachineCamera camB;
+    public CinemachineCamera camC;
+    public CinemachineCamera camD;
+    public CinemachineCamera camPlayer;
 
 
-    [Button("Transition")]
+    /*[Button("Transition")]
     public void transition()
     {
         if (camA.Priority > camB.Priority)
@@ -26,5 +29,5 @@ public class GameManager : MonoBehaviour
     public void OnCameraFinished()
     {
         Debug.Log("Camera transition finished!");
-    }
+    }*/
 }
