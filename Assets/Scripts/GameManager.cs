@@ -10,7 +10,13 @@ public class GameManager : MonoBehaviour
     public CinemachineCamera camC;
     public CinemachineCamera camD;
     public CinemachineCamera camPlayer;
-
+    public GameObject AreaCinematic;
+    public FirstPersonController Player;
+    public void Update()
+    {
+        
+    }
+    
 
     /*[Button("Transition")]
     public void transition()
